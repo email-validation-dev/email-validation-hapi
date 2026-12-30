@@ -2,6 +2,17 @@
 
 All notable changes to `@email-validation/hapi`. Semantic Versioning.
 
+## [1.1.6] - 2026-12-30
+
+### Security
+
+- Security fixes. Please update to 1.1.6.
+
+### Changed
+
+- Needs hapi 21.4.15 or later, or hapi 20. On an older 21, run `npm install @hapi/hapi@21`. This package's code is
+  unchanged.
+
 ## [1.1.5] - 2026-12-28
 
 - Built with the types of our JavaScript SDK 1.3.0. No change in the code.

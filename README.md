@@ -27,10 +27,10 @@ server.route({
   schema (`malformed: 'next'` lets it go on).
 
 ESM with TypeScript types. The only dependency is our JavaScript SDK (`@email-validation/sdk`, one attempt per check,
-the key only to our two hosts, redirects never followed); `@hapi/hapi` (21.4.14 or later, or 20) is a peer and `joi` (17.13.9 or
+the key only to our two hosts, redirects never followed); `@hapi/hapi` (21.4.15 or later, or 20) is a peer and `joi` (17.13.9 or
 later, or 18.3.1 or later) an optional one. Node.js 24 (the SDK's `engines`).
 
-**Have a hapi 21 older than 21.4.14? Update it: `npm install @hapi/hapi@21`.** Older versions have [published
+**Have a hapi 21 older than 21.4.15? Update it: `npm install @hapi/hapi@21`.** Older versions have [published
 weaknesses](https://github.com/hapijs/hapi/security/advisories), in hapi and its parts and not in this package. **On hapi 20?**
 This version no longer gets security fixes from its makers; please update.
 

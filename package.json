@@ -1,6 +1,6 @@
 {
   "name": "@email-validation/hapi",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "description": "A hapi route pre-handler and a Joi extension that check an email address can receive mail, with the email-validation.org API.",
   "keywords": [
     "hapi",
@@ -12,7 +12,7 @@
     "email-verification",
     "signup"
   ],
-  "homepage": "https://email-validation.org/",
+  "homepage": "https://email-validation.org/docs/guides/hapi/",
   "author": "Email Validation LLC <support@email-validation.org>",
   "license": "MIT",
   "type": "module",
@@ -35,7 +35,7 @@
     "node": ">=24"
   },
   "peerDependencies": {
-    "@hapi/hapi": "^20.0.0 || ^21.4.14",
+    "@hapi/hapi": "^20.0.0 || ^21.4.15",
     "joi": "^17.13.9 || ^18.3.1"
   },
   "peerDependenciesMeta": {
