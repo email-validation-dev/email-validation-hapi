@@ -1,6 +1,6 @@
 {
   "name": "@email-validation/hapi",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "description": "A hapi route pre-handler and a Joi extension that check an email address can receive mail, with the email-validation.org API.",
   "keywords": [
     "hapi",
@@ -44,7 +44,7 @@
     }
   },
   "dependencies": {
-    "@email-validation/sdk": "^1.1.0"
+    "@email-validation/sdk": "^1.3.1"
   },
   "repository": {
     "type": "git",

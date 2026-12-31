@@ -2,6 +2,10 @@
 
 All notable changes to `@email-validation/hapi`. Semantic Versioning.
 
+## [1.1.8] - 2026-12-31
+
+- Security fixes. Please update to 1.1.8.
+
 ## [1.1.7] - 2026-12-31
 
 - Built with the types of our JavaScript SDK 1.3.1. No change in the code.
